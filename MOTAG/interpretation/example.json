@@ -1,0 +1,12 @@
+{
+  "encoding_root": "ENCODING_ROOT",
+  "fold_dir": "FOLD_05",
+  "encoder": "LOCAL_PUBMEDBERT",
+  "phrase_review_dir": "REVIEW_FOLDER",
+  "spans_file": "REVIEWED_SPANS.json",
+  "device": "cuda:0",
+  "seed": 42,
+  "embedding_atol": 0.00001,
+  "permutations": 128,
+  "shap_seeds": [42]
+}

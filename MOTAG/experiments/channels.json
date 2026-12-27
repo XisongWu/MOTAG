@@ -1,0 +1,81 @@
+{
+  "source": "NCG7.2 coding-only driver table",
+  "ranking_rule": "unique NCG positive genes per cancer, descending; ties alphabetical",
+  "ranking": [
+    "BRCA",
+    "COAD",
+    "READ",
+    "ESCA",
+    "STAD",
+    "HNSC",
+    "BLCA",
+    "LIHC",
+    "UCEC",
+    "LUAD",
+    "PRAD",
+    "KIRC",
+    "THCA",
+    "LUSC",
+    "KIRP",
+    "CESC"
+  ],
+  "counts": {
+    "BLCA": 101,
+    "BRCA": 261,
+    "CESC": 17,
+    "COAD": 150,
+    "ESCA": 139,
+    "HNSC": 127,
+    "KIRC": 50,
+    "KIRP": 24,
+    "LIHC": 83,
+    "LUAD": 65,
+    "LUSC": 25,
+    "PRAD": 56,
+    "READ": 150,
+    "STAD": 137,
+    "THCA": 36,
+    "UCEC": 76
+  },
+  "sets": {
+    "2": [
+      "BRCA",
+      "COAD"
+    ],
+    "4": [
+      "BRCA",
+      "COAD",
+      "READ",
+      "ESCA"
+    ],
+    "8": [
+      "BRCA",
+      "COAD",
+      "READ",
+      "ESCA",
+      "STAD",
+      "HNSC",
+      "BLCA",
+      "LIHC"
+    ],
+    "16": [
+      "BRCA",
+      "COAD",
+      "READ",
+      "ESCA",
+      "STAD",
+      "HNSC",
+      "BLCA",
+      "LIHC",
+      "UCEC",
+      "LUAD",
+      "PRAD",
+      "KIRC",
+      "THCA",
+      "LUSC",
+      "KIRP",
+      "CESC"
+    ]
+  },
+  "note": "READ and COAD share the same NCG colorectal evidence and tie at 150 genes."
+}

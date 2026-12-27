@@ -1,0 +1,78 @@
+{
+  "F2": [
+    "plot.py",
+    {
+      "Fig2": "Fig2",
+      "FigS1": "FigS26"
+    }
+  ],
+  "Fig3": [
+    "plot.py",
+    {
+      "Fig3": "Fig3"
+    }
+  ],
+  "Fig4": [
+    "plot.py",
+    {
+      "Fig4": "Fig4"
+    }
+  ],
+  "Fig5": [
+    "plot.py",
+    {
+      "Fig5": "Fig5"
+    }
+  ],
+  "Fig6": [
+    "plot.py",
+    {
+      "Fig6": "Fig6"
+    }
+  ],
+  "S2": [
+    "S27_plot.py",
+    {
+      "FigS2": "Fig_S27"
+    }
+  ],
+  "S3": [
+    "code/analyze_three_seed_shap.py",
+    {
+      "FigS3": "report/figures/Main_SHAP_four_panels"
+    }
+  ],
+  "S4": [
+    "code/plot.py",
+    {
+      "FigS4": "figures/FigS4"
+    }
+  ],
+  "S8": [
+    "code/plot.py",
+    {
+      "FigS8": "figures/FigS22"
+    }
+  ],
+  "S9": [
+    "code/plot.py",
+    {
+      "FigS9": "figures/FigS23",
+      "FigS10": "figures/FigS24"
+    }
+  ],
+  "S11": [
+    "code/ranks.py",
+    {
+      "FigS11": "figures/Fig6_rank_detail"
+    }
+  ],
+  "S5_7": [
+    "code/plot.py",
+    {
+      "FigS5": "figures/FigS5",
+      "FigS6": "figures/FigS6",
+      "FigS7": "figures/FigS7"
+    }
+  ]
+}

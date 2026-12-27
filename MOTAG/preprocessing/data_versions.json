@@ -1,0 +1,51 @@
+{
+  "networks": {
+    "CPDB": "835fbdab54814815e9fffe0d71f194f7be1d67c67de03d77b3f518e151f504c8",
+    "IREF_2015": "1f9a8b8b96d2485c01ba13e3703f36ce97a22520dfd56442295cf967c64a9e92",
+    "IREF": "2fcf2983d2b2620ff6df8829b7135d81ba2ed701dc8dae7e0874659e224fa446",
+    "MULTINET": "c35238157547b3973b4a1bd5447132e71ecf7ff9e746d27857fe811fd88698e9",
+    "PCNET": "b0dbd22915ec031823cdb8b77d6494a85af6a70624a49931c2d444ed5d99b0be",
+    "STRINGdb": "4b0e53a8724585049f30fc385e03ab9f2f6173dd9ac532fce99bb898e2324a48"
+  },
+  "encoder": {
+    "prepared_report_sha256": "80a3014a36254436b7edea0ca9ed6d65f2852a857b26b59efd049498f6c04f39",
+    "model_files_sha256": {
+      "config.json": "56bab767c02bc792897638feb8addc06d483d9c73769a5f554bbabea1f5507a1",
+      "pytorch_model.bin": "ad7bbb66376cfd6b2db3447192b034efe016337cbef135c35c411fd61b13c193",
+      "tokenizer_config.json": "53b6f42b8b8daddbdc6d3532c324187a92b46c1602bd6e8d4ad5a413b4fc90e1",
+      "vocab.txt": "79489a52be45e6fa033521e8ce8e4f62aedc0a742ee2aa6fc04667e5b0b1454d"
+    },
+    "max_tokens": 512,
+    "dimension": 768,
+    "rows": 89053,
+    "pooling": "content-token-weighted mean across ALL nonoverlapping windows; final L2 normalization",
+    "transformers_version": "4.46.3",
+    "torch_version": "1.8.0",
+    "encoder_script_sha256": "567aa66b16e8c22407b2159efab09c609e4c427ac25db0f6ba358685653b563b",
+    "loader_script_sha256": "4784780c41133197109a39cf476684e94cdc1bd2593f74d7e57553b5d57579b6",
+    "device": "cuda",
+    "batch_size": 4,
+    "documents_per_batch": 16
+  },
+  "revision": "e1354b7a3a09615f6aba48dfad4b7a613eef7062",
+  "embedding_hashes": {
+    "embeddings.npy": "d9092137cae0b60caf03e768b7f1e986683fe283f7422c27f01cc6677cd0d88e",
+    "token_counts.npy": "f05a1b4b5c26b0cd9da77599533a8dfc81a472b9c4dae7fa79f27f4a1f9b9619",
+    "pair_keys.npy": "b7977d998b3ed5bde570871dac4a8a73ae3d397094d483e6ecd413ca20bbf15a",
+    "text_sha256.npy": "76a857e5234091d3ba3a4d70a147d6b117b26c5e3070e9f1a5b7b966b7479f2c"
+  },
+  "raw": {
+    "human_gene_reports.jsonl.gz": "8de26423e68439ca2332853bb8edbacccd24081af42481cbf85363c2c377313e",
+    "human_all_uniprot.tsv": "aed887510e22ae1d0a76631984fa6b194eeea9be113149b4574b0f384da1281a",
+    "HUMAN-uniprot.gaf.gz": "a0afba19dfb1f8fa996bc1bdcd61fd0c9bd4cf0d2bf2509d09ac86993c0e70a2",
+    "go-basic.obo": "b08d45b268b8c24ccb2513dbbbc7d4df9f6521c099b413f79eb31e06e0fa3bcc"
+  },
+  "versions": {
+    "numpy": "1.24.4",
+    "sklearn": "1.3.2",
+    "scipy": "1.10.1",
+    "pandas": "2.0.3",
+    "h5py": "3.11.0",
+    "torch": "1.8.0"
+  }
+}

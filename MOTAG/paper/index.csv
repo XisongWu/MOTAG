@@ -1,0 +1,33 @@
+﻿id,entry,input,notes
+Fig1,reproduce.py,Fig1.pdf,Reference only. Editable design unavailable.
+Fig2,plots/F2/plot.py,F2/,Pre-edit layout. See submitted PDF for panel d and final resolution.
+FigS1,plots/F2/plot.py,F2/,Intermediate data redraw
+Fig3,plots/Fig3/plot.py,Fig3/,Intermediate data redraw
+Fig4,plots/Fig4/plot.py,Fig4/,Intermediate data redraw
+Fig5,plots/Fig5/plot.py,Fig5/,Intermediate data redraw
+Fig6,plots/Fig6/plot.py,Fig6/,Intermediate data redraw
+FigS2,plots/S2/S27_plot.py,S2/,Intermediate data redraw
+FigS3,plots/S3/code/analyze_three_seed_shap.py,S3/,Intermediate data redraw
+FigS4,plots/S4/code/plot.py,S4/,Renumbered. Minor number rendering differences.
+FigS8,plots/S8/code/plot.py,S8/,Intermediate data redraw
+FigS9,plots/S9/code/plot.py,S9/,Intermediate data redraw
+FigS10,plots/S9/code/plot.py,S9/,Intermediate data redraw
+FigS11,plots/S11/code/ranks.py,S11/,Intermediate data redraw
+FigS5,plots/S5_7/code/plot.py,S5_7/,Renumbered. Minor number rendering differences.
+FigS6,plots/S5_7/code/plot.py,S5_7/,Renumbered. Minor number rendering differences.
+FigS7,plots/S5_7/code/plot.py,S5_7/,Renumbered. Minor number rendering differences.
+Table1,reproduce.py,tables/cells.csv,Phase 1/5 values and paper labels
+Table2,reproduce.py,tables/cells.csv,Phase 1/5 values and paper labels
+Table3,reproduce.py,tables/cells.csv,Phase 1/5 values and paper labels
+Table4,reproduce.py,tables/cells.csv,Phase 1/5 values and paper labels
+TableS1,reproduce.py,tables/cells.csv,Phase 1/5 values and paper labels
+TableS2,reproduce.py,tables/cells.csv,Phase 1/5 values and paper labels
+TableS3,reproduce.py,tables/cells.csv,Phase 1/5 values and paper labels
+TableS4,reproduce.py,tables/cells.csv,Phase 1/5 values and paper labels
+TableS5,reproduce.py,tables/cells.csv,Phase 1/5 values and paper labels
+TableS6,reproduce.py,tables/cells.csv,Phase 1/5 values and paper labels
+TableS7,reproduce.py,tables/cells.csv,Phase 1/5 values and paper labels
+TableS8,reproduce.py,tables/pairs.csv,Phase 4 folds
+TableS9,reproduce.py,tables/TableS9.csv,Phase 6 results
+TableS10,reproduce.py,tables/TableS10.csv,Phase 6 results
+TableS11,reproduce.py,tables/TableS11.csv,Phase 6 results

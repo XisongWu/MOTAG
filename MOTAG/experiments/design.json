@@ -1,0 +1,12 @@
+{
+  "networks": ["CPDB","IREF","IREF_2015","MULTINET","PCNET","STRINGdb"],
+  "cancers": ["BLCA","BRCA","CESC","COAD","ESCA","HNSC","KIRC","KIRP","LIHC","LUAD","LUSC","PRAD","STAD","THCA","UCEC"],
+  "paired": ["CPDB","STRINGdb"],
+  "seeds": [42,2026,3407],
+  "modalities": ["cpdb_omics_only","cpdb_text_only","cpdb_concat","cpdb_edge_off"],
+  "ablation": ["ablation_no_text","ablation_no_node_text","ablation_additive_fusion","ablation_no_classifier_gcn","ablation_no_omics_gate","ablation_uniform_omics","ablation_no_omics_gcn","ablation_no_semantic_edge"],
+  "factorial": {"F":"pan_cancer","N":"ablation_no_semantic_edge","E":"ablation_no_node_text","B":"ablation_no_text"},
+  "shuffle": [1001,1002,1003,1004,1005,1006,1007,1008,1009,1010],
+  "widths": [2,4,8,16],
+  "baselines": ["MTGCN","SGCD","HGDC","MODIG","DRIVE","deepCDG"]
+}

@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "intended_target": "human cancer driver gene classification",
+  "profiles": {
+    "cancer_driver": ["direct_label", "oncology", "cancer_catalog", "cancer_syndrome"],
+    "strict": ["direct_label", "oncology", "cancer_catalog", "cancer_syndrome", "clinical", "disease_claim", "cancer_cell_line"]
+  },
+  "rules": [
+    {"id":"direct_label","pattern":"\\b(?:proto[- ]?oncogen\\w*|oncoprotein\\w*|tumou?r[- ]suppress(?:or|ion)\\w*|(?:cancer[- ]|somatic[- ])?driver[- ](?:gene|mutation|variant|alteration)s?|(?:cancer|tumou?r)[- ]drivers?|passenger[- ](?:gene|mutation|variant)s?)\\b"},
+    {"id":"oncology","pattern":"\\b(?:cancer\\w*|tumou?r\\w*|oncogen\\w*|oncomir\\w*|carcin\\w*|adenocarcin\\w*|neoplas\\w*|malignan\\w*|metasta\\w*|leuk(?:a)?em\\w*|lymphoma\\w*|myeloma\\w*|melanoma\\w*|sarcoma\\w*|glioma\\w*|glioblastoma\\w*|neuroblastoma\\w*|retinoblastoma\\w*|medulloblastoma\\w*|adenoma\\w*|adenomat\\w*|antineoplast\\w*)\\b"},
+    {"id":"cancer_catalog","pattern":"\\b(?:COSMIC|IntOGen|OncoKB|DriverDB\\d*|TSGene|TCGA|PCAWG|Cancer Gene Census|Network of Cancer Genes|CGC|NCG)\\b"},
+    {"id":"cancer_syndrome","pattern":"\\b(?:Li[- ]Fraumeni|Lynch syndrome|von Hippel[- ]Lindau|Peutz[- ]Jeghers|Cowden syndrome|Wilms(?:'|’)?|familial adenomatous polyposis)\\b"},
+    {"id":"clinical","pattern":"\\b(?:prognos\\w*|diagnos\\w*|biomarker\\w*|chemotherap\\w*|radiotherap\\w*|immunotherap\\w*|patient\\w*|clinical(?:ly)?|therapeutic target\\w*|drug resistan\\w*|overall survival|disease[- ]free survival|treatment response)\\b"},
+    {"id":"disease_claim","pattern":"\\b(?:diseases?|disorders?|syndromes?|pathogenic\\w*|susceptibility|predispos\\w*)\\b"},
+    {"id":"cancer_cell_line","pattern":"\\b(?:HeLa|MCF[- ]?7|MDA[- ]MB[- ]\\d+|A549|HCT[- ]?116|U2OS|SK[- ]BR[- ]3|PC[- ]3)\\b"}
+  ],
+  "notes": [
+    "Handwritten risk-reduction rules, not an exhaustive cancer vocabulary or proof of no leakage.",
+    "Keep normal mechanisms such as DNA repair, apoptosis, cell cycle, phosphorylation and proliferation.",
+    "Freeze the rules before model evaluation; do not select rules using held-out labels or scores.",
+    "Regexes are case-insensitive; add project-specific phrases explicitly and version the file."
+  ]
+}

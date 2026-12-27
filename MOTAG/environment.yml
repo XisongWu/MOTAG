@@ -1,0 +1,16 @@
+name: motag-reference
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.8.15
+  - pip
+  - pytorch=1.8.0
+  - cudatoolkit=11.1
+  - numpy=1.24.4
+  - scipy=1.10.1
+  - pandas=2.0.3
+  - scikit-learn=1.3.2
+  - h5py=3.11.0
+  # Then install matching compiled PyG packages and requirements.txt.

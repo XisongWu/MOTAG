@@ -1,0 +1,399 @@
+{
+  "ablation_additive_fusion": {
+    "kwargs": {
+      "omics_dim": 16,
+      "active_codes": [
+        "mut",
+        "meth",
+        "exp"
+      ],
+      "hidden": 128,
+      "classifier_hidden": 64,
+      "dropout": 0.3,
+      "edge_gate": false,
+      "fusion": "knowledge",
+      "query_mode": "shared_equal_gate",
+      "use_block_embedding": true,
+      "drop_text_blocks": [
+        3,
+        4
+      ],
+      "text_fusion": "additive",
+      "modulation_strength": 0.5,
+      "semantic_edge_gate": true,
+      "semantic_edge_strength": 0.5,
+      "node_text_modulation": true,
+      "omics_gate": true,
+      "omics_fusion": "adaptive",
+      "omics_gcn": true,
+      "classifier_gcn": true
+    },
+    "control": null,
+    "edge_checkpointing": true
+  },
+  "pan_cancer": {
+    "kwargs": {
+      "omics_dim": 16,
+      "active_codes": [
+        "mut",
+        "meth",
+        "exp"
+      ],
+      "hidden": 128,
+      "classifier_hidden": 64,
+      "dropout": 0.3,
+      "edge_gate": false,
+      "fusion": "knowledge",
+      "query_mode": "shared_equal_gate",
+      "use_block_embedding": true,
+      "drop_text_blocks": [
+        3,
+        4
+      ],
+      "text_fusion": "normalized_additive",
+      "modulation_strength": 0.5,
+      "semantic_edge_gate": true,
+      "semantic_edge_strength": 0.5,
+      "node_text_modulation": true,
+      "omics_gate": true,
+      "omics_fusion": "adaptive",
+      "omics_gcn": true,
+      "classifier_gcn": true
+    },
+    "control": null,
+    "edge_checkpointing": true
+  },
+  "ablation_no_classifier_gcn": {
+    "kwargs": {
+      "omics_dim": 16,
+      "active_codes": [
+        "mut",
+        "meth",
+        "exp"
+      ],
+      "hidden": 128,
+      "classifier_hidden": 64,
+      "dropout": 0.3,
+      "edge_gate": false,
+      "fusion": "knowledge",
+      "query_mode": "shared_equal_gate",
+      "use_block_embedding": true,
+      "drop_text_blocks": [
+        3,
+        4
+      ],
+      "text_fusion": "normalized_additive",
+      "modulation_strength": 0.5,
+      "semantic_edge_gate": true,
+      "semantic_edge_strength": 0.5,
+      "node_text_modulation": true,
+      "omics_gate": true,
+      "omics_fusion": "adaptive",
+      "omics_gcn": true,
+      "classifier_gcn": false
+    },
+    "control": null,
+    "edge_checkpointing": true
+  },
+  "ablation_no_node_text": {
+    "kwargs": {
+      "omics_dim": 16,
+      "active_codes": [
+        "mut",
+        "meth",
+        "exp"
+      ],
+      "hidden": 128,
+      "classifier_hidden": 64,
+      "dropout": 0.3,
+      "edge_gate": false,
+      "fusion": "knowledge",
+      "query_mode": "shared_equal_gate",
+      "use_block_embedding": true,
+      "drop_text_blocks": [
+        3,
+        4
+      ],
+      "text_fusion": "normalized_additive",
+      "modulation_strength": 0.5,
+      "semantic_edge_gate": true,
+      "semantic_edge_strength": 0.5,
+      "node_text_modulation": false,
+      "omics_gate": true,
+      "omics_fusion": "adaptive",
+      "omics_gcn": true,
+      "classifier_gcn": true
+    },
+    "control": null,
+    "edge_checkpointing": true
+  },
+  "ablation_no_omics_gate": {
+    "kwargs": {
+      "omics_dim": 16,
+      "active_codes": [
+        "mut",
+        "meth",
+        "exp"
+      ],
+      "hidden": 128,
+      "classifier_hidden": 64,
+      "dropout": 0.3,
+      "edge_gate": false,
+      "fusion": "knowledge",
+      "query_mode": "shared_equal_gate",
+      "use_block_embedding": true,
+      "drop_text_blocks": [
+        3,
+        4
+      ],
+      "text_fusion": "normalized_additive",
+      "modulation_strength": 0.5,
+      "semantic_edge_gate": true,
+      "semantic_edge_strength": 0.5,
+      "node_text_modulation": true,
+      "omics_gate": false,
+      "omics_fusion": "adaptive",
+      "omics_gcn": true,
+      "classifier_gcn": true
+    },
+    "control": null,
+    "edge_checkpointing": true
+  },
+  "ablation_no_omics_gcn": {
+    "kwargs": {
+      "omics_dim": 16,
+      "active_codes": [
+        "mut",
+        "meth",
+        "exp"
+      ],
+      "hidden": 128,
+      "classifier_hidden": 64,
+      "dropout": 0.3,
+      "edge_gate": false,
+      "fusion": "knowledge",
+      "query_mode": "shared_equal_gate",
+      "use_block_embedding": true,
+      "drop_text_blocks": [
+        3,
+        4
+      ],
+      "text_fusion": "normalized_additive",
+      "modulation_strength": 0.5,
+      "semantic_edge_gate": true,
+      "semantic_edge_strength": 0.5,
+      "node_text_modulation": true,
+      "omics_gate": true,
+      "omics_fusion": "adaptive",
+      "omics_gcn": false,
+      "classifier_gcn": true
+    },
+    "control": null,
+    "edge_checkpointing": true
+  },
+  "ablation_no_semantic_edge": {
+    "kwargs": {
+      "omics_dim": 16,
+      "active_codes": [
+        "mut",
+        "meth",
+        "exp"
+      ],
+      "hidden": 128,
+      "classifier_hidden": 64,
+      "dropout": 0.3,
+      "edge_gate": false,
+      "fusion": "knowledge",
+      "query_mode": "shared_equal_gate",
+      "use_block_embedding": true,
+      "drop_text_blocks": [
+        3,
+        4
+      ],
+      "text_fusion": "normalized_additive",
+      "modulation_strength": 0.5,
+      "semantic_edge_gate": false,
+      "semantic_edge_strength": 0.5,
+      "node_text_modulation": true,
+      "omics_gate": true,
+      "omics_fusion": "adaptive",
+      "omics_gcn": true,
+      "classifier_gcn": true
+    },
+    "control": null,
+    "edge_checkpointing": false
+  },
+  "ablation_no_text": {
+    "kwargs": {
+      "omics_dim": 16,
+      "active_codes": [
+        "mut",
+        "meth",
+        "exp"
+      ],
+      "hidden": 128,
+      "classifier_hidden": 64,
+      "dropout": 0.3,
+      "edge_gate": false,
+      "fusion": "no_text",
+      "query_mode": "specific",
+      "use_block_embedding": true,
+      "drop_text_blocks": [
+        3,
+        4
+      ],
+      "text_fusion": "additive",
+      "modulation_strength": 0.5,
+      "semantic_edge_gate": false,
+      "semantic_edge_strength": 0.5,
+      "node_text_modulation": true,
+      "omics_gate": true,
+      "omics_fusion": "adaptive",
+      "omics_gcn": true,
+      "classifier_gcn": true
+    },
+    "control": null,
+    "edge_checkpointing": false
+  },
+  "ablation_uniform_omics": {
+    "kwargs": {
+      "omics_dim": 16,
+      "active_codes": [
+        "mut",
+        "meth",
+        "exp"
+      ],
+      "hidden": 128,
+      "classifier_hidden": 64,
+      "dropout": 0.3,
+      "edge_gate": false,
+      "fusion": "knowledge",
+      "query_mode": "shared_equal_gate",
+      "use_block_embedding": true,
+      "drop_text_blocks": [
+        3,
+        4
+      ],
+      "text_fusion": "normalized_additive",
+      "modulation_strength": 0.5,
+      "semantic_edge_gate": true,
+      "semantic_edge_strength": 0.5,
+      "node_text_modulation": true,
+      "omics_gate": true,
+      "omics_fusion": "uniform",
+      "omics_gcn": true,
+      "classifier_gcn": true
+    },
+    "control": null,
+    "edge_checkpointing": true
+  },
+  "cpdb_concat": {
+    "kwargs": {
+      "active_codes": [
+        "mut",
+        "meth",
+        "exp"
+      ],
+      "omics_dim": 16,
+      "hidden": 128,
+      "classifier_hidden": 64,
+      "dropout": 0.3
+    },
+    "control": "concat",
+    "edge_checkpointing": false
+  },
+  "cpdb_edge_off": {
+    "kwargs": {
+      "omics_dim": 16,
+      "active_codes": [
+        "mut",
+        "meth",
+        "exp"
+      ],
+      "hidden": 128,
+      "classifier_hidden": 64,
+      "dropout": 0.3,
+      "edge_gate": false,
+      "fusion": "knowledge",
+      "query_mode": "shared_equal_gate",
+      "use_block_embedding": true,
+      "drop_text_blocks": [
+        3,
+        4
+      ],
+      "text_fusion": "normalized_additive",
+      "modulation_strength": 0.5,
+      "semantic_edge_gate": false,
+      "semantic_edge_strength": 0.5,
+      "node_text_modulation": true,
+      "omics_gate": true,
+      "omics_fusion": "adaptive",
+      "omics_gcn": true,
+      "classifier_gcn": true
+    },
+    "control": null,
+    "edge_checkpointing": false
+  },
+  "cpdb_omics_only": {
+    "kwargs": {
+      "active_codes": [
+        "mut",
+        "meth",
+        "exp"
+      ],
+      "omics_dim": 16,
+      "hidden": 128,
+      "classifier_hidden": 64,
+      "dropout": 0.3
+    },
+    "control": "omics_only",
+    "edge_checkpointing": false
+  },
+  "cpdb_text_only": {
+    "kwargs": {
+      "active_codes": [
+        "mut",
+        "meth",
+        "exp"
+      ],
+      "omics_dim": 16,
+      "hidden": 128,
+      "classifier_hidden": 64,
+      "dropout": 0.3
+    },
+    "control": "text_only",
+    "edge_checkpointing": false
+  },
+  "cancer_specific": {
+    "kwargs": {
+      "omics_dim": 1,
+      "active_codes": [
+        "mut",
+        "meth",
+        "exp"
+      ],
+      "hidden": 48,
+      "classifier_hidden": 64,
+      "dropout": 0.3,
+      "edge_gate": false,
+      "fusion": "knowledge",
+      "query_mode": "shared_equal_gate",
+      "use_block_embedding": true,
+      "drop_text_blocks": [
+        3,
+        4
+      ],
+      "text_fusion": "normalized_additive",
+      "modulation_strength": 0.5,
+      "semantic_edge_gate": true,
+      "semantic_edge_strength": 0.5,
+      "node_text_modulation": true,
+      "omics_gate": true,
+      "omics_fusion": "adaptive",
+      "omics_gcn": true,
+      "classifier_gcn": true
+    },
+    "control": null,
+    "edge_checkpointing": false
+  }
+}

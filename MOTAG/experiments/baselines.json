@@ -1,0 +1,262 @@
+[
+  {
+    "model": "MTGCN",
+    "task": "pan",
+    "implementation": "MTGCN",
+    "entry": "run_mtgcn_unified_cv_original_unmodified.py",
+    "sha256": "f5a89c9616f4f59d54f7d5b86da47a86fec07bf1c89428dde075de4f34345178",
+    "provenance": "candidate",
+    "execution": "review_only",
+    "arguments": [
+      "--root",
+      "{project}",
+      "--network",
+      "{network}",
+      "--fold",
+      "{fold}"
+    ],
+    "fold_mode": "explicit"
+  },
+  {
+    "model": "MTGCN",
+    "task": "specific",
+    "implementation": "MTGCN",
+    "entry": "run_mtgcn_15cancer_cpdb.py",
+    "sha256": "d638f82d71bd35f1577905ffb201a691763cbef8332e9ffe15afa75331335e47",
+    "provenance": "candidate",
+    "execution": "review_only",
+    "arguments": [
+      "--root",
+      "{unified}",
+      "--cancer",
+      "{cancer}",
+      "--fold",
+      "{fold}",
+      "--output-dir",
+      "{out}"
+    ],
+    "fold_mode": "explicit"
+  },
+  {
+    "model": "SGCD",
+    "task": "pan",
+    "implementation": "SGCD",
+    "entry": "run_sgcd_unified_cv_original.py",
+    "sha256": "c97fbf3683de06c22103ec35787f83d6fb643b51439f4bd8c49f67b35b9a3fe9",
+    "provenance": "candidate",
+    "execution": "review_only",
+    "arguments": [
+      "--root",
+      "{project}",
+      "--network",
+      "{network}",
+      "--fold",
+      "{fold}"
+    ],
+    "fold_mode": "explicit"
+  },
+  {
+    "model": "SGCD",
+    "task": "specific",
+    "implementation": "SGCD",
+    "entry": "run_sgcd_cpdb_15cancer.py",
+    "sha256": "ba891febd9e52c0759c8b5582ef118602364700a6819cc42fe65b715b7721ad0",
+    "provenance": "candidate",
+    "execution": "review_only",
+    "arguments": [
+      "--root",
+      "{unified}",
+      "--cancer",
+      "{cancer}",
+      "--fold",
+      "{fold}",
+      "--output-dir",
+      "{out}",
+      "--model-root",
+      "{project}"
+    ],
+    "fold_mode": "explicit"
+  },
+  {
+    "model": "HGDC",
+    "task": "pan",
+    "implementation": "HGDC",
+    "entry": "run_hgdc_unified_cv_with_summary_original.py",
+    "sha256": "edce2e6426175dcc357abfe102df8a3e096b761ba5bb5d12f7e0540941cc2dde",
+    "provenance": "candidate",
+    "execution": "review_only",
+    "arguments": [
+      "--root",
+      "{project}",
+      "--network",
+      "{network}",
+      "--fold",
+      "{fold}"
+    ],
+    "fold_mode": "explicit"
+  },
+  {
+    "model": "HGDC",
+    "task": "specific",
+    "implementation": "HGDC",
+    "entry": "run_hgdc_cpdb_15cancer.py",
+    "sha256": "b3ca8e79d00a2af1240512bfa19d91f66f7e91e37533d8c3b2075098c1743610",
+    "provenance": "candidate",
+    "execution": "review_only",
+    "arguments": [
+      "--root",
+      "{unified}",
+      "--cancer",
+      "{cancer}",
+      "--fold",
+      "{fold}",
+      "--output-dir",
+      "{out}",
+      "--model-root",
+      "{project}"
+    ],
+    "fold_mode": "explicit"
+  },
+  {
+    "model": "MODIG",
+    "task": "pan",
+    "implementation": "MODIG",
+    "entry": "run_modig_unified_cv_with_summary.py",
+    "sha256": "bab810543a7d764b072f51921106b06f6ebce2ab4e2e440052786798954e097f",
+    "provenance": "candidate",
+    "execution": "review_only",
+    "arguments": [
+      "--project-root",
+      "{project}",
+      "--network",
+      "{network}",
+      "--fold",
+      "{fold}"
+    ],
+    "fold_mode": "explicit"
+  },
+  {
+    "model": "MODIG",
+    "task": "specific",
+    "implementation": "MODIG_PPI",
+    "entry": "run_modig_ppi_cpdb_15cancer.py",
+    "sha256": "e9a2a13804033a0cfdc7db3cf681328cece33a4c3951885a99e050c8e7c02031",
+    "provenance": "candidate",
+    "execution": "review_only",
+    "arguments": [
+      "--root",
+      "{unified}",
+      "--cancer",
+      "{cancer}",
+      "--fold",
+      "{fold}",
+      "--output-dir",
+      "{out}",
+      "--model-root",
+      "{project}"
+    ],
+    "fold_mode": "explicit"
+  },
+  {
+    "model": "DRIVE",
+    "task": "pan",
+    "implementation": "DRIVE",
+    "entry": "main.py",
+    "sha256": "17d0100c800110acebc7c5669d09037a4ba9b4c8f6b89ab7f6acf62b89dd0b45",
+    "provenance": "local_snapshot",
+    "execution": "review_only",
+    "arguments": [
+      "--dataset",
+      "{network}",
+      "--output_dir",
+      "{out}",
+      "--data_dir",
+      "{emogi}",
+      "--device",
+      "{device}",
+      "--max_epochs",
+      "30",
+      "--kfold",
+      "5",
+      "--val_ratio",
+      "0.2",
+      "--split_seed",
+      "42",
+      "--seed",
+      "1234",
+      "--run",
+      "1",
+      "--patience",
+      "0",
+      "--improvement",
+      "2g",
+      "--loss_type",
+      "combined",
+      "--lr",
+      "0.0149",
+      "--wd",
+      "5e-05"
+    ],
+    "fold_mode": "internal_cv"
+  },
+  {
+    "model": "DRIVE",
+    "task": "specific",
+    "implementation": "DRIVE",
+    "entry": "train.py",
+    "sha256": "00e38a1306e82d98520cc3f6c7a0c2783fdd1e16d7b17acf3dd21ee3a559e74c",
+    "provenance": "local_snapshot",
+    "execution": "review_only",
+    "arguments": [
+      "--model",
+      "DRIVE",
+      "--cancer",
+      "{cancer}",
+      "--device",
+      "cpu",
+      "--output",
+      "{out}"
+    ],
+    "fold_mode": "internal_cv"
+  },
+  {
+    "model": "deepCDG",
+    "task": "pan",
+    "implementation": "deepCDG",
+    "entry": "train.py",
+    "sha256": "9c9d7a9eecb9da9332f4e95c47cbbdf535e919a0ffb99eb4fcdf3dc11eadb44f",
+    "provenance": "local_snapshot",
+    "execution": "review_only",
+    "arguments": [
+      "--dataset",
+      "{network}",
+      "--device",
+      "0",
+      "--early-stop-metric",
+      "train_loss",
+      "--output_dir",
+      "{out}"
+    ],
+    "fold_mode": "internal_cv"
+  },
+  {
+    "model": "deepCDG",
+    "task": "specific",
+    "implementation": "deepCDG",
+    "entry": "train.py",
+    "sha256": "00e38a1306e82d98520cc3f6c7a0c2783fdd1e16d7b17acf3dd21ee3a559e74c",
+    "provenance": "local_snapshot",
+    "execution": "review_only",
+    "arguments": [
+      "--model",
+      "deepCDG",
+      "--cancer",
+      "{cancer}",
+      "--device",
+      "cuda:0",
+      "--output",
+      "{out}"
+    ],
+    "fold_mode": "internal_cv"
+  }
+]
