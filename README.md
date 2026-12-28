@@ -6,7 +6,7 @@ MOTAG: A multi-omics text-augmented graph neural network for cancer driver gene 
 
 - [Training data (v1)](https://doi.org/10.5281/zenodo.25683578) — six networks, gene embeddings and masks, multi-omics features, 15 cancer-specific tasks and five-fold partitions.
 - [Aggregate results](https://doi.org/10.5281/zenodo.25676146) — summary tables, selected figure source data and fold-level metrics.
-- [Software archive (v1.0.0-rc.1)](https://doi.org/10.5281/zenodo.25675358) — the Python scripts and configurations match the [v1.0.0 release](https://github.com/XisongWu/MOTAG/releases/tag/v1.0.0).
+- [Software archive (v1.0.0)](https://doi.org/10.5281/zenodo.25711125) — the Python scripts and configurations match the [v1.0.0 release](https://github.com/XisongWu/MOTAG/releases/tag/v1.0.0).
 
 ## Using the training data
 
